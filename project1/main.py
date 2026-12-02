@@ -19,7 +19,6 @@ def main():
 
     while True:
         user_input = input("\nYou: ").strip()
-
         if user_input == "quit":
             break
 
